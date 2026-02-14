@@ -1,10 +1,13 @@
-# we_will_reich_you
+# We Will Reich You
+
+<img src="./we_will_reich_you.png" width=450>
+
 
 A Steve Reich-style phase music generator. Takes a short mono audio clip and
 produces a stereo track where the left and right channels loop the same sound
 at slightly different speeds, so they gradually drift out of phase and
 eventually realign — the technique Reich pioneered in pieces like *Come Out*
-(1966) and *It's Gonna Rain* (1965).
+(1966) and *It's Gonna Rain* (1965), and then Clapping Music (1972) against We Will Rock You (1977).
 
 ![Made with Claude](claude.png)
 
